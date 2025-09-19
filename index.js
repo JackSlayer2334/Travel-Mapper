@@ -39,7 +39,9 @@ async function getDbData(){
   console.log(ans);
   return ans
   } catch(err){
+    let ans = []
     console.log("Error in fatching Data")
+    return ans;
   }
 }
 
